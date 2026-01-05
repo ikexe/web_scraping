@@ -1,4 +1,5 @@
 # import required files and modules
+from urllib import response
 import requests
 from bs4 import BeautifulSoup
 import smtplib
@@ -6,7 +7,7 @@ import time
 import json
 
 #Open the params.json file
-with open('params.json','r') as file:
+with open(r'C:\Users\Ishan\Ishan_25b1074\web_scraping\Week3-Assignment\params.json','r') as file:
     params = json.load(file)
     
 headers = {
@@ -18,12 +19,13 @@ def check_price(soup, prev_price=0):
   
     #TODO 1: Fetch the Product Title (it should be a string) using the soup object
     #<START>
-    title = None 
+    soup = BeautifulSoup(response.text, 'html.parser')
+    title = soup.find('span', {'id': 'productTitle'}).text
     #<END>
 
     #TODO 2: Fetch the Price using the Soup Object. It should also be a string
     #<START>
-    price = None 
+    price = soup.find('span', class_ = 'a-price-whole').text.replace(',','')
     #<END>
     
     #converting the string amount to float
@@ -62,7 +64,7 @@ def send_mail(diff,below_budget=True):
     
     server.sendmail(
       params["Sender_Email"],   # enter sender email id
-      params["Reciever_Email"], # enter receiver email id
+      params["Receiver_Email"], # enter receiver email id
       msg                   # message that is to be sent
     )
     #print a message to check if the email has been sent
@@ -112,12 +114,12 @@ while(True):
   # send a request to fetch HTML of the page
   #TODO 3: Fetch the response oject from URL and headers specified in params.json using requests library
   #<START>
-  response = None 
+  response = requests.get(params["URL"], headers=headers)
   #<END>
 
   # create the soup object  
   #<TODO 4: Parse the response into a bs4 soup object using appropriate parser and encoding and store it in an object named soup
-  soup = None
+  soup = BeautifulSoup(response.text, 'html.parser')
   #<END>
 
   prev_price = check_price(soup, prev_price)
