@@ -25,4 +25,14 @@
 ### Assignment
 - Making a price tracker for a product on amazon such that a mail is sent when the product drops below a certain price (although this part was already mostly given and I did only the main scraping part)
 
+## Week - 4
+- Scraping dynamic websites using Selenium
+- Resources:
+    - https://www.toptal.com/python/web-scraping-with-python
+    - https://www.analyticsvidhya.com/blog/2022/07/scraping-imdb-reviews-in-python-using-selenium/
+
+
+## Final Project
+- Problem statement : [Google Docs Link](https://docs.google.com/document/d/1AtHvGmtSVjDW1aG_IHbZXG1eM4Z1KgRB-L1Gpt9c9OI/edit?tab=t.0)
+
 

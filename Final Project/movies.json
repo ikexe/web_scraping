@@ -1,0 +1,1600 @@
+[
+    {
+        "title": "1. The Shawshank Redemption",
+        "year": "1994",
+        "genre": [
+            "Drama"
+        ],
+        "summary": "A banker convicted of uxoricide forms a friendship over a quarter century with a hardened convict, while maintaining his innocence and trying to remain hopeful through simple compassion.",
+        "runtime": "2h 22m",
+        "certification": "R",
+        "rating": "9.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi3877612057/?ref_=sr_tsp_tr",
+        "director": [
+            "Frank Darabont"
+        ],
+        "cast": [
+            "Tim Robbins",
+            "Morgan Freeman",
+            "Bob Gunton"
+        ]
+    },
+    {
+        "title": "2. The Godfather",
+        "year": "1972",
+        "genre": [
+            "Crime",
+            "Drama"
+        ],
+        "summary": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+        "runtime": "2h 55m",
+        "certification": "R",
+        "rating": "9.2",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_QL75_UY133_CR2,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1629995801/?ref_=sr_tsp_tr",
+        "director": [
+            "Francis Ford Coppola"
+        ],
+        "cast": [
+            "Marlon Brando",
+            "Al Pacino",
+            "James Caan"
+        ]
+    },
+    {
+        "title": "3. The Dark Knight",
+        "year": "2008",
+        "genre": [
+            "Action",
+            "Crime",
+            "Drama"
+        ],
+        "summary": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+        "runtime": "2h 32m",
+        "certification": "PG-13",
+        "rating": "9.1",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi324468761/?ref_=sr_tsp_tr",
+        "director": [
+            "Christopher Nolan"
+        ],
+        "cast": [
+            "Christian Bale",
+            "Heath Ledger",
+            "Aaron Eckhart"
+        ]
+    },
+    {
+        "title": "4. The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "genre": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+        ],
+        "summary": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+        "runtime": "3h 21m",
+        "certification": "PG-13",
+        "rating": "9.0",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2081145881/?ref_=sr_tsp_tr",
+        "director": [
+            "Peter Jackson"
+        ],
+        "cast": [
+            "Elijah Wood",
+            "Viggo Mortensen",
+            "Ian McKellen"
+        ]
+    },
+    {
+        "title": "5. Schindler's List",
+        "year": "1993",
+        "genre": [
+            "Biography",
+            "Drama",
+            "History"
+        ],
+        "summary": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
+        "runtime": "3h 15m",
+        "certification": "R",
+        "rating": "9.0",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1158527769/?ref_=sr_tsp_tr",
+        "director": [
+            "Steven Spielberg"
+        ],
+        "cast": [
+            "Liam Neeson",
+            "Ralph Fiennes",
+            "Ben Kingsley"
+        ]
+    },
+    {
+        "title": "6. 12 Angry Men",
+        "year": "1957",
+        "genre": [
+            "Crime",
+            "Drama"
+        ],
+        "summary": "The jury in a New York City murder trial is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence before jumping to a hasty verdict.",
+        "runtime": "1h 36m",
+        "certification": "Approved",
+        "rating": "9.0",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2924462873/?ref_=sr_tsp_tr",
+        "director": [
+            "Sidney Lumet"
+        ],
+        "cast": [
+            "Henry Fonda",
+            "Lee J. Cobb",
+            "Martin Balsam"
+        ]
+    },
+    {
+        "title": "7. The Godfather Part II",
+        "year": "1974",
+        "genre": [
+            "Crime",
+            "Drama"
+        ],
+        "summary": "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate.",
+        "runtime": "3h 22m",
+        "certification": "R",
+        "rating": "9.0",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDIxMzBlZDktZjMxNy00ZGI4LTgxNDEtYWRlNzRjMjJmOGQ1XkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi696162841/?ref_=sr_tsp_tr",
+        "director": [
+            "Francis Ford Coppola"
+        ],
+        "cast": [
+            "Al Pacino",
+            "Robert De Niro",
+            "Robert Duvall"
+        ]
+    },
+    {
+        "title": "8. The Lord of the Rings: The Fellowship of the Ring",
+        "year": "2001",
+        "genre": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+        ],
+        "summary": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+        "runtime": "2h 58m",
+        "certification": "PG-13",
+        "rating": "8.9",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNzIxMDQ2YTctNDY4MC00ZTRhLTk4ODQtMTVlOWY4NTdiYmMwXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi684573465/?ref_=sr_tsp_tr",
+        "director": [
+            "Peter Jackson"
+        ],
+        "cast": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Orlando Bloom"
+        ]
+    },
+    {
+        "title": "9. Inception",
+        "year": "2010",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+        ],
+        "summary": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+        "runtime": "2h 28m",
+        "certification": "PG-13",
+        "rating": "8.8",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2959588889/?ref_=sr_tsp_tr",
+        "director": [
+            "Christopher Nolan"
+        ],
+        "cast": [
+            "Leonardo DiCaprio",
+            "Joseph Gordon-Levitt",
+            "Elliot Page"
+        ]
+    },
+    {
+        "title": "10. Pulp Fiction",
+        "year": "1994",
+        "genre": [
+            "Crime",
+            "Drama"
+        ],
+        "summary": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+        "runtime": "2h 34m",
+        "certification": "R",
+        "rating": "8.8",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2620371481/?ref_=sr_tsp_tr",
+        "director": [
+            "Quentin Tarantino"
+        ],
+        "cast": [
+            "John Travolta",
+            "Uma Thurman",
+            "Samuel L. Jackson"
+        ]
+    },
+    {
+        "title": "11. Fight Club",
+        "year": "1999",
+        "genre": [
+            "Crime",
+            "Drama",
+            "Thriller"
+        ],
+        "summary": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+        "runtime": "2h 19m",
+        "certification": "R",
+        "rating": "8.8",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi123455001/?ref_=sr_tsp_tr",
+        "director": [
+            "David Fincher"
+        ],
+        "cast": [
+            "Brad Pitt",
+            "Edward Norton",
+            "Meat Loaf"
+        ]
+    },
+    {
+        "title": "12. The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "genre": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+        ],
+        "summary": "While Frodo and Sam edge closer to Mordor with the help of the shifty Gollum, the divided fellowship makes a stand against Sauron's new ally, Saruman, and his hordes of Isengard.",
+        "runtime": "2h 59m",
+        "certification": "PG-13",
+        "rating": "8.8",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMGQxMDdiOWUtYjc1Ni00YzM1LWE2NjMtZTg3Y2JkMjEzMTJjXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1170392601/?ref_=sr_tsp_tr",
+        "director": [
+            "Peter Jackson"
+        ],
+        "cast": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Viggo Mortensen"
+        ]
+    },
+    {
+        "title": "13. Forrest Gump",
+        "year": "1994",
+        "genre": [
+            "Drama",
+            "Romance"
+        ],
+        "summary": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+        "runtime": "2h 22m",
+        "certification": "PG-13",
+        "rating": "8.8",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi3567517977/?ref_=sr_tsp_tr",
+        "director": [
+            "Robert Zemeckis"
+        ],
+        "cast": [
+            "Tom Hanks",
+            "Robin Wright",
+            "Gary Sinise"
+        ]
+    },
+    {
+        "title": "14. The Good, the Bad and the Ugly",
+        "year": "1966",
+        "genre": [
+            "Adventure",
+            "Drama",
+            "Western"
+        ],
+        "summary": "A bounty-hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+        "runtime": "2h 58m",
+        "certification": "R",
+        "rating": "8.8",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMWM5ZjQxM2YtNDlmYi00ZDNhLWI4MWUtN2VkYjBlMTY1ZTkwXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi3416964889/?ref_=sr_tsp_tr",
+        "director": [
+            "Sergio Leone"
+        ],
+        "cast": [
+            "Clint Eastwood",
+            "Eli Wallach",
+            "Lee Van Cleef"
+        ]
+    },
+    {
+        "title": "15. Interstellar",
+        "year": "2014",
+        "genre": [
+            "Adventure",
+            "Drama",
+            "Sci-Fi"
+        ],
+        "summary": "When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.",
+        "runtime": "2h 49m",
+        "certification": "PG-13",
+        "rating": "8.7",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi892845593/?ref_=sr_tsp_tr",
+        "director": [
+            "Christopher Nolan"
+        ],
+        "cast": [
+            "Matthew McConaughey",
+            "Anne Hathaway",
+            "Jessica Chastain"
+        ]
+    },
+    {
+        "title": "16. The Matrix",
+        "year": "1999",
+        "genre": [
+            "Action",
+            "Sci-Fi"
+        ],
+        "summary": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
+        "runtime": "2h 16m",
+        "certification": "R",
+        "rating": "8.7",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1032782617/?ref_=sr_tsp_tr",
+        "director": [
+            "Lana Wachowski",
+            "Lilly Wachowski"
+        ],
+        "cast": [
+            "Keanu Reeves",
+            "Laurence Fishburne",
+            "Carrie-Anne Moss"
+        ]
+    },
+    {
+        "title": "17. Goodfellas",
+        "year": "1990",
+        "genre": [
+            "Biography",
+            "Crime",
+            "Drama"
+        ],
+        "summary": "The story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito.",
+        "runtime": "2h 25m",
+        "certification": "R",
+        "rating": "8.7",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2673654553/?ref_=sr_tsp_tr",
+        "director": [
+            "Martin Scorsese"
+        ],
+        "cast": [
+            "Robert De Niro",
+            "Ray Liotta",
+            "Joe Pesci"
+        ]
+    },
+    {
+        "title": "18. Star Wars: Episode V - The Empire Strikes Back",
+        "year": "1980",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+        ],
+        "summary": "After the Empire overpowers the Rebel Alliance, Luke Skywalker begins training with Jedi Master Yoda, while Darth Vader and bounty hunter Boba Fett pursue his friends across the galaxy.",
+        "runtime": "2h 4m",
+        "certification": "PG",
+        "rating": "8.7",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTkxNGFlNDktZmJkNC00MDdhLTg0MTEtZjZiYWI3MGE5NWIwXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2072035097/?ref_=sr_tsp_tr",
+        "director": [
+            "Irvin Kershner"
+        ],
+        "cast": [
+            "Mark Hamill",
+            "Harrison Ford",
+            "Carrie Fisher"
+        ]
+    },
+    {
+        "title": "19. 12th Fail",
+        "year": "2023",
+        "genre": [
+            "Biography",
+            "Drama"
+        ],
+        "summary": "The real-life story of IPS Officer Manoj Kumar Sharma and IRS Officer Shraddha Joshi.",
+        "runtime": "2h 27m",
+        "certification": null,
+        "rating": "8.7",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNTE3OTIxZDYtNjA0NC00N2YxLTg1NGQtOTYxNmZkMDkwOWNjXkEyXkFqcGc@._V1_QL75_UY133_CR6,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1088210713/?ref_=sr_tsp_tr",
+        "director": [
+            "Vidhu Vinod Chopra"
+        ],
+        "cast": [
+            "Vikrant Massey",
+            "Medha Shankr",
+            "Anant Joshi"
+        ]
+    },
+    {
+        "title": "20. The Green Mile",
+        "year": "1999",
+        "genre": [
+            "Crime",
+            "Drama",
+            "Fantasy"
+        ],
+        "summary": "A death row guard learns that a gentle giant in his charge possesses a mysterious gift.",
+        "runtime": "3h 9m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi552796441/?ref_=sr_tsp_tr",
+        "director": [
+            "Frank Darabont"
+        ],
+        "cast": [
+            "Tom Hanks",
+            "Michael Clarke Duncan",
+            "David Morse"
+        ]
+    },
+    {
+        "title": "21. Se7en",
+        "year": "1995",
+        "genre": [
+            "Crime",
+            "Drama",
+            "Mystery"
+        ],
+        "summary": "Two detectives, a rookie and a veteran, hunt a serial killer who uses the seven deadly sins as his motives.",
+        "runtime": "2h 7m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BY2IzNzMxZjctZjUxZi00YzAxLTk3ZjMtODFjODdhMDU5NDM1XkEyXkFqcGc@._V1_QL75_UX90_CR0,4,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2508831257/?ref_=sr_tsp_tr",
+        "director": [
+            "David Fincher"
+        ],
+        "cast": [
+            "Morgan Freeman",
+            "Brad Pitt",
+            "Kevin Spacey"
+        ]
+    },
+    {
+        "title": "22. The Silence of the Lambs",
+        "year": "1991",
+        "genre": [
+            "Crime",
+            "Drama",
+            "Horror"
+        ],
+        "summary": "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims.",
+        "runtime": "1h 58m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi3377380121/?ref_=sr_tsp_tr",
+        "director": [
+            "Jonathan Demme"
+        ],
+        "cast": [
+            "Jodie Foster",
+            "Anthony Hopkins",
+            "Scott Glenn"
+        ]
+    },
+    {
+        "title": "23. Saving Private Ryan",
+        "year": "1998",
+        "genre": [
+            "Drama",
+            "War"
+        ],
+        "summary": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose comrades have been killed in action.",
+        "runtime": "2h 49m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1908983577/?ref_=sr_tsp_tr",
+        "director": [
+            "Steven Spielberg"
+        ],
+        "cast": [
+            "Tom Hanks",
+            "Matt Damon",
+            "Tom Sizemore"
+        ]
+    },
+    {
+        "title": "24. City of God",
+        "year": "2002",
+        "genre": [
+            "Crime",
+            "Drama"
+        ],
+        "summary": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin.",
+        "runtime": "2h 10m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjY4NGI5OTUtY2ZlZS00Zjk4LTk5N2MtN2JmYWVjNGNmMGRlXkEyXkFqcGc@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1783208985/?ref_=sr_tsp_tr",
+        "director": [
+            "Kátia Lund",
+            "Fernando Meirelles"
+        ],
+        "cast": [
+            "Alexandre Rodrigues",
+            "Leandro Firmino",
+            "Matheus Nachtergaele"
+        ]
+    },
+    {
+        "title": "25. One Flew Over the Cuckoo's Nest",
+        "year": "1975",
+        "genre": [
+            "Drama"
+        ],
+        "summary": "A rebellious convict is sent to a psychiatric hospital for evaluation in 1963 Oregon, and encourages his docile companions to take more control of their lives and defy the tyrannical head nurse.",
+        "runtime": "2h 13m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjBkMjgzMzYtNzRiMS00NDc3LWE4YTUtZjYxYjZhNjNhYzhhXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi799784473/?ref_=sr_tsp_tr",
+        "director": [
+            "Milos Forman"
+        ],
+        "cast": [
+            "Jack Nicholson",
+            "Louise Fletcher",
+            "Michael Berryman"
+        ]
+    },
+    {
+        "title": "26. Star Wars: Episode IV - A New Hope",
+        "year": "1977",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+        ],
+        "summary": "Luke Skywalker joins forces with a Jedi Knight, a cocky pilot, a Wookiee and two droids to save the galaxy from the Empire's world-destroying battle station, while also attempting to rescue Princess Leia from the mysterious Darth Vader.",
+        "runtime": "2h 1m",
+        "certification": "PG",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BOGUwMDk0Y2MtNjBlNi00NmRiLTk2MWYtMGMyMDlhYmI4ZDBjXkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2055257881/?ref_=sr_tsp_tr",
+        "director": [
+            "George Lucas"
+        ],
+        "cast": [
+            "Mark Hamill",
+            "Harrison Ford",
+            "Carrie Fisher"
+        ]
+    },
+    {
+        "title": "27. Terminator 2: Judgment Day",
+        "year": "1991",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+        ],
+        "summary": "A cyborg from the future, identical to the one who failed to kill Sarah Connor, must now protect her ten-year-old son John from an even more advanced and powerful cyborg.",
+        "runtime": "2h 17m",
+        "certification": "R",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNGMyMGNkMDUtMjc2Ni00NWFlLTgyODEtZTY2MzBiZTg0OWZiXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2748889369/?ref_=sr_tsp_tr",
+        "director": [
+            "James Cameron"
+        ],
+        "cast": [
+            "Arnold Schwarzenegger",
+            "Linda Hamilton",
+            "Edward Furlong"
+        ]
+    },
+    {
+        "title": "28. Spirited Away",
+        "year": "2001",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Family"
+        ],
+        "summary": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches and spirits, and where humans are changed into beasts.",
+        "runtime": "2h 4m",
+        "certification": "PG",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi3619684633/?ref_=sr_tsp_tr",
+        "director": [
+            "Hayao Miyazaki"
+        ],
+        "cast": [
+            "Miyu Irino",
+            "Rumi Hiiragi",
+            "Mari Natsuki"
+        ]
+    },
+    {
+        "title": "29. Life Is Beautiful",
+        "year": "1997",
+        "genre": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "summary": "When an open-minded Jewish waiter and his son become victims of the Holocaust, he uses a perfect mixture of will, humor and imagination to protect his son from the dangers around their camp.",
+        "runtime": "1h 56m",
+        "certification": "PG-13",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2332801561/?ref_=sr_tsp_tr",
+        "director": [
+            "Roberto Benigni"
+        ],
+        "cast": [
+            "Roberto Benigni",
+            "Nicoletta Braschi",
+            "Giorgio Cantarini"
+        ]
+    },
+    {
+        "title": "30. It's a Wonderful Life",
+        "year": "1946",
+        "genre": [
+            "Drama",
+            "Family",
+            "Fantasy"
+        ],
+        "summary": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
+        "runtime": "2h 10m",
+        "certification": "PG",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi1101988121/?ref_=sr_tsp_tr",
+        "director": [
+            "Frank Capra"
+        ],
+        "cast": [
+            "James Stewart",
+            "Donna Reed",
+            "Lionel Barrymore"
+        ]
+    },
+    {
+        "title": "31. Seven Samurai",
+        "year": "1954",
+        "genre": [
+            "Action",
+            "Drama"
+        ],
+        "summary": "Farmers from a village exploited by bandits hire a veteran samurai for protection, and he gathers six other samurai to join him.",
+        "runtime": "3h 27m",
+        "certification": "Not Rated",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZjliMWExOTMtZDQ3ZS00NWU3LWIyN2EtMjllNzk3ZTNlYzg4XkEyXkFqcGc@._V1_QL75_UY133_CR2,0,90,133_.jpg",
+        "trailer_url": "https://www.imdb.com/video/vi2923348761/?ref_=sr_tsp_tr",
+        "director": [
+            "Akira Kurosawa"
+        ],
+        "cast": [
+            "Toshirô Mifune",
+            "Takashi Shimura",
+            "Keiko Tsushima"
+        ]
+    },
+    {
+        "title": "32. Harakiri",
+        "year": "1962",
+        "genre": null,
+        "summary": "When a ronin requesting seppuku at a feudal lord's palace is told of the brutal suicide of another ronin who previously visited, he reveals how their pasts are intertwined - and in doing so challenges the clan's integrity.",
+        "runtime": "2h 13m",
+        "certification": "Not Rated",
+        "rating": "8.6",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZThiZjU5ZDQtZDI4Mi00ZGYyLTkzOTktYmIzZTFlZTkxYzg5XkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "33. Parasite",
+        "year": "2019",
+        "genre": null,
+        "summary": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+        "runtime": "2h 12m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "34. The Prestige",
+        "year": "2006",
+        "genre": null,
+        "summary": "Two friends and fellow magicians become bitter enemies after a sudden tragedy. As they devote themselves to this rivalry, they make sacrifices that bring them fame but, with terrible consequences.",
+        "runtime": "2h 10m",
+        "certification": "PG-13",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTM3MzQ5MjQ5OF5BMl5BanBnXkFtZTcwMTQ3NzMzMw@@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "35. The Departed",
+        "year": "2006",
+        "genre": null,
+        "summary": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+        "runtime": "2h 31m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "36. Whiplash",
+        "year": "2014",
+        "genre": null,
+        "summary": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+        "runtime": "1h 46m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDFjOWFkYzktYzhhMC00NmYyLTkwY2EtYjViMDhmNzg0OGFkXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "37. The Usual Suspects",
+        "year": "1995",
+        "genre": null,
+        "summary": "The sole survivor of a pier shoot-out tells the story of how a notorious criminal influenced the events that began with five criminals meeting in a seemingly random police lineup.",
+        "runtime": "1h 46m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BOTE5MDUxZDUtZWZmZC00NDVmLWFhOGQtNWI2YTc4NzY3MGQ0XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "38. Django Unchained",
+        "year": "2012",
+        "genre": null,
+        "summary": "With the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi.",
+        "runtime": "2h 45m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "39. Gladiator",
+        "year": "2000",
+        "genre": null,
+        "summary": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+        "runtime": "2h 35m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "40. Back to the Future",
+        "year": "1985",
+        "genre": null,
+        "summary": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.",
+        "runtime": "1h 56m",
+        "certification": "PG",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZmM3ZjE0NzctNjBiOC00MDZmLTgzMTUtNGVlOWFlOTNiZDJiXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "41. Spider-Man: Across the Spider-Verse",
+        "year": "2023",
+        "genre": null,
+        "summary": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
+        "runtime": "2h 20m",
+        "certification": "PG",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "42. Léon: The Professional",
+        "year": "1994",
+        "genre": null,
+        "summary": "When her family is murdered by a group of corrupt officers led by the tyrannical Norman Stansfield, a young 12-year-old girl enlists the help of an Italian-American hitman to seek revenge.",
+        "runtime": "1h 50m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNGRkYTNhOWQtYmI0Ni00MjZhLWJmMzAtMTA2Mjg4NGNiNDU0XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "43. Alien",
+        "year": "1979",
+        "genre": null,
+        "summary": "After investigating a mysterious transmission of unknown origin, the crew of a commercial spacecraft encounters a deadly lifeform.",
+        "runtime": "1h 57m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BN2NhMDk2MmEtZDQzOC00MmY5LThhYzAtMDdjZGFjOGZjMjdjXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "44. The Intouchables",
+        "year": "2011",
+        "genre": null,
+        "summary": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+        "runtime": "1h 52m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "45. The Pianist",
+        "year": "2002",
+        "genre": null,
+        "summary": "During WWII, acclaimed Polish musician Wladyslaw faces various struggles as he loses contact with his family. As the situation worsens, he hides in the ruins of Warsaw in order to survive.",
+        "runtime": "2h 30m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjEwNmEwYjgtNTk3ZC00NjljLTg5ZDctZTY3ZGQwZjRkZmQxXkEyXkFqcGc@._V1_QL75_UY133_CR3,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "46. American History X",
+        "year": "1998",
+        "genre": null,
+        "summary": "A white supremacist is released from prison a changed man and hopes to prevent his younger brother from following in his footsteps.",
+        "runtime": "1h 59m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMzhiOTQ0NDItOTg0Zi00OGVmLWE0OGEtMTI4NDM0NWMxZWU4XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "47. Grave of the Fireflies",
+        "year": "1988",
+        "genre": null,
+        "summary": "A young boy and his little sister struggle to survive in Japan during World War II.",
+        "runtime": "1h 28m",
+        "certification": "Not Rated",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNTY5MmE2OGMtN2IxNC00MDY4LTkwMGEtZDUzOTYyNWE0ZTNjXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "48. The Lion King",
+        "year": "1994",
+        "genre": null,
+        "summary": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+        "runtime": "1h 28m",
+        "certification": "G",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZGRiZDZhZjItM2M3ZC00Y2IyLTk3Y2MtMWY5YjliNDFkZTJlXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "49. Once Upon a Time in the West",
+        "year": "1968",
+        "genre": null,
+        "summary": "A mysterious stranger with a harmonica teams up with a notorious desperado to protect a beautiful widow and her land from a ruthless assassin in the employ of a railroad tycoon.",
+        "runtime": "2h 46m",
+        "certification": "PG-13",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZjYyNGY1MDEtN2I1MC00MGVhLTljZTYtODQ1NzQ0ODc2NzZlXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "50. Cinema Paradiso",
+        "year": "1988",
+        "genre": null,
+        "summary": "Salvatore, a famous film director, returns to his hometown for the funeral of the local theater's film projectionist, Alfredo. He reminisces about his life as a young boy falling in love with cinema.",
+        "runtime": "2h 54m",
+        "certification": "PG",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTljNzc4YWEtYTZlMS00ODMyLWIwMTAtNWQxY2VkMDEwYTk5XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "51. Casablanca",
+        "year": "1942",
+        "genre": null,
+        "summary": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco.",
+        "runtime": "1h 42m",
+        "certification": "PG",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNWEzN2U1YTYtYTQyMS00NTVkLWE2NGQtZWFlMmM0MDNjMmRiXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "52. Psycho",
+        "year": "1960",
+        "genre": null,
+        "summary": "A secretary on the run for embezzlement takes refuge at a secluded California motel owned by a repressed man and his overbearing mother.",
+        "runtime": "1h 49m",
+        "certification": "R",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjZhMzFiZjItODA3ZC00MmRhLWIzMGYtMmVjOWUwYTA3MTRjXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "53. Rear Window",
+        "year": "1954",
+        "genre": null,
+        "summary": "A bored photographer recovering from a broken leg passes the time by watching his neighbors and begins to suspect one of them of murder.",
+        "runtime": "1h 52m",
+        "certification": "PG",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BODZhOWI1ODgtMzdiOS00YjNkLTgwOGUtYmIyZDg5ZmQwMzQ1XkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "54. City Lights",
+        "year": "1931",
+        "genre": null,
+        "summary": "With the aid of a wealthy erratic tippler, a dewy-eyed tramp who has fallen in love with a sightless flower girl accumulates money to be able to help her medically.",
+        "runtime": "1h 27m",
+        "certification": "G",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BM2U4NjgzODUtODkyOC00YTE2LTlhNTItYzFlYmM1NTEzZDA2XkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "55. Modern Times",
+        "year": "1936",
+        "genre": null,
+        "summary": "The Tramp struggles to live in modern industrial society with the help of a young homeless woman.",
+        "runtime": "1h 27m",
+        "certification": "G",
+        "rating": "8.5",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA4MDU2NDQwN15BMl5BanBnXkFtZTgwODUwNDI2MzE@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "56. Dune: Part Two",
+        "year": "2024",
+        "genre": null,
+        "summary": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the universe, he endeavors to prevent a terrible future.",
+        "runtime": "2h 46m",
+        "certification": "PG-13",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "57. Inglourious Basterds",
+        "year": "2009",
+        "genre": null,
+        "summary": "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same.",
+        "runtime": "2h 33m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "58. Avengers: Endgame",
+        "year": "2019",
+        "genre": null,
+        "summary": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+        "runtime": "3h 1m",
+        "certification": "PG-13",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "59. Memento",
+        "year": "2000",
+        "genre": null,
+        "summary": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer.",
+        "runtime": "1h 53m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMGQ3Y2Q4NjktN2E4Ny00Y2Q2LTliZDUtZTNiNjRhY2I0NGIyXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "60. The Shining",
+        "year": "1980",
+        "genre": null,
+        "summary": "A family heads to an isolated hotel for the winter, where a sinister presence influences the father into violence. At the same time, his psychic son sees horrifying forebodings from both the past and the future.",
+        "runtime": "2h 26m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "61. The Dark Knight Rises",
+        "year": "2012",
+        "genre": null,
+        "summary": "Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again.",
+        "runtime": "2h 44m",
+        "certification": "PG-13",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "62. Spider-Man: Into the Spider-Verse",
+        "year": "2018",
+        "genre": null,
+        "summary": "Teen Miles Morales becomes the Spider-Man of his universe and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
+        "runtime": "1h 57m",
+        "certification": "PG",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "63. Apocalypse Now",
+        "year": "1979",
+        "genre": null,
+        "summary": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+        "runtime": "2h 27m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZDhiMTljYjYtODc1Yy00MmEwLTg2OTYtYmE1YTRmNDE4MmEwXkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "64. Avengers: Infinity War",
+        "year": "2018",
+        "genre": null,
+        "summary": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+        "runtime": "2h 29m",
+        "certification": "PG-13",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "65. Your Name.",
+        "year": "2016",
+        "genre": null,
+        "summary": "Two teenagers share a profound, magical connection upon discovering they are swapping bodies. Things manage to become even more complicated when the boy and girl decide to meet in person.",
+        "runtime": "1h 46m",
+        "certification": "81Metascore",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjI1ODZkYTgtYTY3Yy00ZTJkLWFkOTgtZDUyYWM4MzQwNjk0XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "66. Raiders of the Lost Ark",
+        "year": "1981",
+        "genre": null,
+        "summary": "In 1936, archaeologist Indiana Jones is tasked by Army Intelligence to help locate a legendary ancient power, the Ark of Covenant, before the Nazis get it first.",
+        "runtime": "1h 55m",
+        "certification": "PG",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BOGNhMjg2ZjgtYzk4Ni00MTViLTg1MmUtYzM2MDZiYjZlMmU3XkEyXkFqcGc@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "67. Aliens",
+        "year": "1986",
+        "genre": null,
+        "summary": "Decades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony but finds herself battling the Alien Queen and her offspring.",
+        "runtime": "2h 17m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZjIyNGJhYzYtN2I1My00OTVhLWEyMzItZTVjNDMzOTVkYWViXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "68. Amadeus",
+        "year": "1984",
+        "genre": null,
+        "summary": "The life and work of Wolfgang Amadeus Mozart seen through the eyes of his contemporary and rival, Antonio Salieri.",
+        "runtime": "2h 40m",
+        "certification": "PG",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMzc2MjM0NTMtOGY4NC00NzY1LWE2ODUtZjMzY2RhNGNkZDAyXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "69. The Lives of Others",
+        "year": "2006",
+        "genre": null,
+        "summary": "In 1984 East Berlin, an agent of the secret police conducting surveillance on a writer and his lover finds himself becoming increasingly absorbed by their lives.",
+        "runtime": "2h 17m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjM1N2Q0YWEtN2E5MC00NDM3LTk2NTEtMTc1NTk5OTA5ZGIzXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "70. WALL·E",
+        "year": "2008",
+        "genre": null,
+        "summary": "A robot who is responsible for cleaning a waste-covered Earth meets another robot and falls in love with her. Together, they set out on a journey that will alter the fate of mankind.",
+        "runtime": "1h 38m",
+        "certification": "G",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "71. 3 Idiots",
+        "year": "2009",
+        "genre": null,
+        "summary": "Two friends are searching for their long lost companion. They revisit their college days and recall the memories of their friend who inspired them to think differently, even as the rest of the world called them \"idiots\".",
+        "runtime": "2h 50m",
+        "certification": "PG-13",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "72. Coco",
+        "year": "2017",
+        "genre": null,
+        "summary": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+        "runtime": "1h 45m",
+        "certification": "PG",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_QL75_UY133_CR2,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "73. Capernaum",
+        "year": "2018",
+        "genre": null,
+        "summary": "While serving a five-year sentence for a violent crime, a 12-year-old boy sues his parents for neglect.",
+        "runtime": "2h 6m",
+        "certification": "R",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYzEyMzQ1OTktZTljZi00OWQzLWE2ZmUtZjQyNzBjYjE1NTc0XkEyXkFqcGc@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "74. Sunset Boulevard",
+        "year": "1950",
+        "genre": null,
+        "summary": "A screenwriter develops a dangerous relationship with a faded film star determined to make a triumphant return.",
+        "runtime": "1h 50m",
+        "certification": "Approved",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTU0NTkyNzYwMF5BMl5BanBnXkFtZTgwMDU0NDk5MTI@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "75. Das Boot",
+        "year": "1981",
+        "genre": null,
+        "summary": "A German U-boat stalks the frigid waters of the North Atlantic as its young crew experience the sheer terror and claustrophobic life of a submariner in World War II.",
+        "runtime": "2h 29m",
+        "certification": "85Metascore",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNGU0MWZlMTUtM2Y3Ny00NGNmLWE5NmEtN2YxOWQzMGM3ZWYzXkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "76. Paths of Glory",
+        "year": "1957",
+        "genre": null,
+        "summary": "A colonel defends three of his soldiers in a court-martial after they abandon a suicidal attack.",
+        "runtime": "1h 28m",
+        "certification": "Approved",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNmQ2NmI2ODYtMDQzNS00NzQyLTkzZjgtZmZlYTQ5MTc1OWU3XkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "77. Witness for the Prosecution",
+        "year": "1957",
+        "genre": null,
+        "summary": "A veteran British barrister must defend his client in a murder trial that has surprise after surprise.",
+        "runtime": "1h 56m",
+        "certification": "Approved",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNjRhNTQzMzQtMWViMi00ODQ1LTg0MTEtYWE4ZWZlYjM4YjJhXkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "78. High and Low",
+        "year": "1963",
+        "genre": null,
+        "summary": "An executive of a Yokohama shoe company becomes a victim of extortion when his chauffeur's son is kidnapped by mistake and held for ransom.",
+        "runtime": "2h 23m",
+        "certification": "Not Rated",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMGJiNzllYjktODAzNS00OGUzLTlmY2MtMjA2ZTZhYTY1OTc4XkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "79. The Great Dictator",
+        "year": "1940",
+        "genre": null,
+        "summary": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.",
+        "runtime": "2h 5m",
+        "certification": "G",
+        "rating": "8.4",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjc4ZjEwNDUtMjlmZS00NzQ4LTg2N2MtMGI3ZjMyMmM3ZDM2XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "80. Good Will Hunting",
+        "year": "1997",
+        "genre": null,
+        "summary": "A therapist counsels Will Hunting, a janitor with a genius IQ.",
+        "runtime": "2h 6m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNDdjZGQ5YzEtNTc2My00Mjc0LWFlMTctYzkwMzZlNzdiZWYzXkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "81. Oldboy",
+        "year": "2003",
+        "genre": null,
+        "summary": "After being kidnapped and imprisoned for fifteen years, Oh Dae-Su is released, only to find that he must track down his captor in five days.",
+        "runtime": "2h",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTAwNzNjYWItZmI0Ni00ZTcyLWIwNWMtZjlmNGMxZTEyYTJmXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "82. Eternal Sunshine of the Spotless Mind",
+        "year": "2004",
+        "genre": null,
+        "summary": "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories forever.",
+        "runtime": "1h 48m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTY4NzcwODg3Nl5BMl5BanBnXkFtZTcwNTEwOTMyMw@@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "83. Requiem for a Dream",
+        "year": "2000",
+        "genre": null,
+        "summary": "The drug-induced utopias of four Coney Island people are shattered when their addictions run deep.",
+        "runtime": "1h 42m",
+        "certification": "NC-17",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BN2ZlMjIzZjctYzA2My00ZWYyLWI4ZjctMGI2NWYyNzFiZjAwXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "84. Joker",
+        "year": "2019",
+        "genre": null,
+        "summary": "Arthur Fleck, a party clown and a failed stand-up comedian, leads an impoverished life with his ailing mother. However, when society shuns him and brands him as a freak, he decides to embrace the life of chaos in Gotham City.",
+        "runtime": "2h 2m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "85. The Hunt",
+        "year": "2012",
+        "genre": null,
+        "summary": "A teacher lives a lonely life, all the while struggling over his son's custody. His life slowly gets better as he finds love and receives good news from his son, but his new luck is about to be brutally shattered by an innocent little lie.",
+        "runtime": "1h 55m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTg2NDg3ODg4NF5BMl5BanBnXkFtZTcwNzk3NTc3Nw@@._V1_QL75_UY133_CR2,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "86. Incendies",
+        "year": "2010",
+        "genre": null,
+        "summary": "Twins journey to the Middle East to discover their family history and fulfill their mother's last wishes.",
+        "runtime": "2h 11m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYWFmMjdmNjctNzhhOC00ZmMzLTkwOGItMmVmZDU4MjE2MTYwXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "87. Braveheart",
+        "year": "1995",
+        "genre": null,
+        "summary": "Scottish warrior William Wallace leads his countrymen in a rebellion to free his homeland from the tyranny of King Edward I of England.",
+        "runtime": "2h 58m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNGMxZDBhNGQtYTZlNi00N2UzLWI4NDEtNmUzNWM2NTdmZDA0XkEyXkFqcGc@._V1_QL75_UY133_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "88. American Beauty",
+        "year": "1999",
+        "genre": null,
+        "summary": "A sexually frustrated suburban father has a mid-life crisis after becoming infatuated with his daughter's best friend.",
+        "runtime": "2h 2m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDI1MDE0OTMtMmI2MS00Yjc2LTg2MTItMWExYTg5NzA1OGUzXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "89. Come and See",
+        "year": "1985",
+        "genre": null,
+        "summary": "After finding an old rifle, a young boy joins the Soviet resistance movement against ruthless German forces and experiences the horrors of World War II.",
+        "runtime": "2h 22m",
+        "certification": "Not Rated",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNDlkZmVkZDAtZGFmMS00OWIzLWJkY2YtNWE5NjNhNjhiZGE3XkEyXkFqcGc@._V1_QL75_UX90_CR0,2,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "90. 2001: A Space Odyssey",
+        "year": "1968",
+        "genre": null,
+        "summary": "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two humans and one supercomputer is sent to Jupiter to find its origins.",
+        "runtime": "2h 29m",
+        "certification": "G",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "91. Once Upon a Time in America",
+        "year": "1984",
+        "genre": null,
+        "summary": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan 35 years later, where he must once again confront the ghosts and regrets of his old life.",
+        "runtime": "3h 49m",
+        "certification": "R",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMDQ0ZTg2OGUtZjMyOC00M2M5LThkMmItZmM2MmUzMmIxMWJhXkEyXkFqcGc@._V1_QL75_UX90_CR0,1,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "92. Toy Story",
+        "year": "1995",
+        "genre": null,
+        "summary": "A cowboy doll is profoundly jealous when a new spaceman action figure supplants him as the top toy in a boy's bedroom. When circumstances separate them from their owner, the duo have to put aside their differences to return to him.",
+        "runtime": "1h 21m",
+        "certification": "G",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BZTA3OWVjOWItNjE1NS00NzZiLWE1MjgtZDZhMWI1ZTlkNzYwXkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "93. Princess Mononoke",
+        "year": "1997",
+        "genre": null,
+        "summary": "While seeking to cure himself of a curse, young warrior Ashitaka stumbles into a conflict between the people of Iron Town and Princess Mononoke, a girl raised by wolves, who will stop at nothing to prevent the destruction of her home.",
+        "runtime": "2h 13m",
+        "certification": "PG-13",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNjAzODViNGEtMjBkYi00N2U5LWJjNjAtY2U0MGJhZTEwOTU0XkEyXkFqcGc@._V1_QL75_UX90_CR0,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "94. Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "genre": null,
+        "summary": "After rescuing Han Solo from Jabba the Hutt, the Rebel Alliance attempts to destroy the second Death Star while Luke struggles to help Darth Vader back from the dark side.",
+        "runtime": "2h 11m",
+        "certification": "PG",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNWEwOTI0MmUtMGNmNy00ODViLTlkZDQtZTg1YmQ3MDgyNTUzXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "95. Lawrence of Arabia",
+        "year": "1962",
+        "genre": null,
+        "summary": "The story of T.E. Lawrence, the English officer who successfully united and led the diverse, often warring, Arab tribes during World War I in order to fight the Turks.",
+        "runtime": "3h 47m",
+        "certification": "Approved",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BYjY0YTQ1OTAtYjEyNy00NTQ4LThlMTQtM2QwYTVhYWFhNjU5XkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "96. Toy Story 3",
+        "year": "2010",
+        "genre": null,
+        "summary": "The toys are mistakenly delivered to a day-care center instead of the attic right before Andy leaves for college, and it's up to Woody to convince the other toys that they weren't abandoned and to return home.",
+        "runtime": "1h 43m",
+        "certification": "G",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_QL75_UY133_CR2,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "97. Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+        "year": "1964",
+        "genre": null,
+        "summary": "A mentally unstable American general orders a hydrogen bomb attack on the Soviet Union, triggering a path to global nuclear holocaust that a war room full of politicians and generals frantically tries to stop.",
+        "runtime": "1h 35m",
+        "certification": "PG",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMjFjYzBlOTktMTI2OS00ZWVhLTgxMDUtNzAwODY2NmI3YTAzXkEyXkFqcGc@._V1_QL75_UX90_CR0,3,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "98. The Apartment",
+        "year": "1960",
+        "genre": null,
+        "summary": "A Manhattan insurance clerk tries to rise in his company by letting its executives use his apartment for trysts, but office politics and his own romantic hopes complicate matters.",
+        "runtime": "2h 5m",
+        "certification": "Approved",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BNDdhMzVhOWQtNDU2Mi00ZmZmLWJiZDMtY2QxMjhjY2Y1ZTI5XkEyXkFqcGc@._V1_QL75_UX90_CR0,4,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "99. Singin' in the Rain",
+        "year": "1952",
+        "genre": null,
+        "summary": "A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.",
+        "runtime": "1h 43m",
+        "certification": "G",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMGQzZDFjZWUtZDU4ZS00ZjM3LTgyYmItYjA3YmIwYzRkZWY3XkEyXkFqcGc@._V1_QL75_UY133_CR1,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    },
+    {
+        "title": "100. Ikiru",
+        "year": "1952",
+        "genre": null,
+        "summary": "A bureaucrat tries to find meaning in his life after he discovers he has terminal cancer.",
+        "runtime": "2h 23m",
+        "certification": "Not Rated",
+        "rating": "8.3",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BMmNlZTk4ZjQtY2I5NS00NmNiLTlkNmUtYTc3YmE0ZTk3OGNiXkEyXkFqcGc@._V1_QL75_UY133_CR3,0,90,133_.jpg",
+        "trailer_url": null,
+        "director": "",
+        "cast": ""
+    }
+]
