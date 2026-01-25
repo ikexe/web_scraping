@@ -1,0 +1,3 @@
+- Running the code will take some time (around 5-10 minutes).
+- It does not have any GUI that will pop up.
+- Just wait until the message 'Data saved to movies.json' is printed.
