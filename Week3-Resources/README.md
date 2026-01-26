@@ -1,10 +1,6 @@
 # Week 3
 
-<<<<<<< HEAD
-This week you will be learning BeautifulSoup4 (short form - BS4). What is BS4 you ask? It is a library used to parse the HTML and XML documents and is used for automation. Whats automation? Making a machine do the task for you. Why do you want to automate things? Because humans don't like repetitive tasks. What tasks does BS4 help in? Finding information from some web page by just running one program. Well, actually you find the information and tell the scraper to get it for you whenever you want, however many times you want. You will write the program and get the information from the website. What kind of information?
-=======
 This week you will be learning BeatifulSoup4 (short form - BS4). What is BS4 you ask? It is a library used to parse the HTML and XML documents and is used for automation. Whats automation? Making a machine do the task for you. Why do you want to automate things? Because humans don't like repetitive tasks. What tasks does BS4 help in? Finding information from some web page by just running one program. Well, actually you find the information and tell the scraper to get it for you whenever you want, however many times you want. You will write the program and get the information from the website. What kind of information?
->>>>>>> a81be9ffeef742b533111ca3beb08cbca64006b7
 
 Suppose there is a website which shows you the current stock prices. You can go to the website and look at the prices whenever you want. But suppose you want to keep track of the prices time to time to make a dataset from that. What do you do? Open the website time to time and copy the prices from the website into a file and make the dataset? No. You write a script for that. You make a webscraper that scrapes the required information from your favourite website and store it in the format you want to use it later.
 
