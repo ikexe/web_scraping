@@ -1,3 +1,4 @@
+- Sometimes (rarely), there may be an ad on top of the website and that would mess up the scroll to the load-more button, making the script end prematurely. In that case, just run it again.
 - Running the code will take some time (around 5-10 minutes).
 - It does not have any GUI that will pop up.
 - Just wait until the message 'Data saved to movies.json' is printed.
